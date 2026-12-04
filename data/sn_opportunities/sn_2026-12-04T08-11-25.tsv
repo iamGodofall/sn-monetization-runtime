@@ -1,0 +1,61 @@
+# id	sub	tier	score	bounty	ncom	ageH	op_since	op_nitems	hits	tags	title
+1625094	bitcoin	1	11635	0	14	10.9	127838	1234	recent@bitcoin|top@bitcoin|recent@bitdevs	HOT,SIGNAL	Joint Statement on Prioritizing PQ work
+1625181	bitcoin	1	5112	0	4	8.8	74100	14122	recent@bitcoin|top@bitcoin	HOT,SIGNAL	Two Weeks to Flatten the Elliptic Curve. Safe and Effective PQ Upgrades.
+1625307	bitcoin	1	1346	0	6	4.5	48942	1310	recent@bitcoin|top@bitcoin	HOT,SIGNAL	Freeze Satoshi Coins so they won’t be compromised one day post quantum?
+1625073	art	3	703	0	0	11.6	1552562	222	recent@bitcoin|top@bitcoin	SIGNAL	Adrian Grenier Attached To Star In Bitcoin Thriller Series ‘Self Custody’
+1625072	tech	1	394	0	2	11.6	297791	8201	recent@tech|top@tech	SIGNAL	Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC
+1625084	lightning	1	393	0	1	11.1	280679	24174	recent@lightning|top@lightning	SIGNAL	shocknet/wallet2 v0.3.0 · Release
+1625103	AI	1	287	0	0	10.8	401865	8888	recent@AI|top@AI	SIGNAL	AI is Fueling A Cyberattack Explosion. Cryptography Finding a 'major earthquake'
+1625082	bitcoin	1	274	0	0	11.2	74100	14122	recent@bitcoin|top@bitcoin|recent@bitdevs	SIGNAL	bip-qubit.md - cryptoquick
+1625288	AI	1	265	0	5	5.3	382968	429	recent@AI|top@AI	SIGNAL	Qwen releases Qwen4-35B-A3B weights with a native 1M-token context
+1625157	bitcoin	1	191	0	0	9.2	1450322	190	recent@AI|top@AI	SIGNAL	Elon Musk on Bitcoin's longterm future
+1625101	lightning	1	168	0	4	10.8	328486	5558	recent@lightning|top@lightning	SIGNAL	Bootstrap back online with new ShockWallet and Pub Releases
+1624948	bitcoin	1	4750	0	3	14.7	74100	14122	recent@bitcoin|top@bitcoin	HOT	Tether Fun Unbelievable Details - Part VIII
+1624787	bitcoin	1	4678	0	3	19.9	81644	1152	recent@bitcoin|top@bitcoin	HOT	Video: Using Fireblock's Labs Post-Quantum-Bitcoin Vaults
+1624863	bitcoin	1	4388	0	19	17.4	223678	6694	recent@bitcoin|top@bitcoin	HOT	MisAnthropic spreading fake news on cryptography
+1624670	AI	1	4274	0	23	27.1	241	3053	recent@AI	HOT	Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, OpenAI... 👀
+1625041	bitcoin	1	3452	0	3	12.5	272900	51	recent@bitcoin|top@bitcoin|recent@lightning	HOT	Zaprite checkouts can now pay straight into a self-custodial Lexe wallet
+1624762	bitcoin	1	2910	0	49	20.9	724606	14621	recent@bitcoin|top@bitcoin	HOT	How much fun are you having, poor stackers?
+1624763	tutorials	2	2516	0	4	20.9	9274	30339	recent@lightning|top@lightning	HOT	Lolli allows users to buy gift cards over LN with sats back! Quick Overview
+1624961	bitcoin	1	1889	0	2	14.5	74100	14122	recent@bitcoin|top@bitcoin|recent@bitdevs	HOT	Jeremy Rubin publishes "3 new-ish BIPs" to address the "PQAI threat"
+1624839	bitcoin	1	1860	0	3	18.0	48657	17216	recent@bitcoin|top@bitcoin|recent@AI	HOT	AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday
+1624556	AI	1	1742	0	3	34.7	48657	17216	recent@AI	HOT	Research in Public #21: WISE 2026 Conference Program
+1624841	tech	1	1547	0	2	17.9	879734	10550	recent@privacy|top@privacy|recent@tech	HOT	Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth
+1624696	lightning	1	1136	0	7	25.7	328486	5558	recent@lightning	HOT	Bootstrap Pub key rotation downtime
+1624708	bitcoin	1	1000	0	1	24.9	1621929	8	recent@bitcoin	HOT	Digital Real Estate Launches Extended Appendix As Online Library
+1624645	bitcoin	1	855	0	2	29.4	1552562	222	recent@bitcoin		El Salvador surpasses US in Bitcoin per capita holdings
+1624928	bitcoin	1	801	0	10	15.4	182100	856	recent@bitcoin|top@bitcoin		Take a deep breath on the the NSA and AI cryptography announcement
+1624865	bitcoin	1	774	0	2	17.4	698001	9915	recent@bitcoin|top@bitcoin		Did you think HODL was just a catch phrase?
+1624877	bitcoin	1	724	0	1	17.1	699824	179	recent@bitcoin|top@bitcoin|recent@lightning		Building Unilateral Exit for Spark | By Jesse de Wit
+1624998	bitcoin	1	528	0	0	13.6	280679	24174	recent@bitcoin|top@bitcoin		I Investigated the Shocking Rise in Crypto Attacks | Joe Nakamoto
+1624828	AskSN	2	355	0	0	18.2	296825	5987	recent@bitcoin|top@bitcoin|recent@bitcoin_beginners		Wall Street can now create enormous amounts of paper Bitcoin exposure
+1624913	bitcoin	1	349	0	2	16.2	74100	14122	recent@bitcoin|top@bitcoin|recent@lightning		Cowrie · Federated Cashu Mint
+1624960	bitcoin	1	347	0	2	14.5	30782	26318	recent@bitcoin|top@bitcoin|recent@lightning		Shock Wallet "All sources down"  notification
+1624878	bitcoin	1	320	0	0	17.1	1552562	222	recent@bitcoin|top@bitcoin		ArcLight, a Proprietary AI System for Automated Lightning Network Operations
+1625013	openagents	1	240	0	1	13.3	534967	262	recent@openagents|top@openagents		Episode 303: Cloudflare FUD
+1624927	AI	1	63	0	0	15.4	382968	429	recent@AI|top@AI		MiniMax details M4, a 2.74T multimodal MoE with a 1M-token context
+1625285	bitcoin	1	57	0	1	5.5	1625273	3	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitcoinplusplus		BTC Purchase Tracker: free, open source, offline DCA tracker (local SQLite)
+1625223	AI	1	42	0	1	7.8	1575305	132	recent@AI|top@AI		China drafts rules to stop people falling in love with humanoid robots
+1624989	AI	1	42	0	0	13.8	1575305	132	recent@AI|top@AI		Perplexity's own agent caught an autonomous AI hacker hunting for Bedrock keys
+1624869	AI	1	42	0	1	17.3	382968	429	recent@AI|top@AI		Agent Harnesses Need Their eBPF
+1624564	devs	1	37	0	1	34.4	297791	8201	recent@devs		NSA urges immediate shift to safer, new encryption
+1625162	bitcoin_beginners	1	36	0	2	9.1	1622566	14	recent@bitcoin_beginners|top@bitcoin_beginners		How to get bitcoin for free???
+1624988	bitcoin	1	36	0	0	13.9	296825	5987	recent@bitcoin_beginners|top@bitcoin_beginners		At Africa Bitcoin Conference, Just integrated BitMsika into Machankura Wallet
+1624819	tech	1	36	0	0	18.5	296825	5987	recent@bitcoin_beginners|top@bitcoin_beginners		Joint Statement on Recent Advances in Cryptographic & Cybersecurity Capabilities
+1624715	events	3	36	0	0	24.4	296825	5987	recent@bitcoin_beginners		[Live] Africa Bitcoin Conference 2026. Day 2
+1624766	bitcoin_Mining	1	36	0	0	20.8	1532836	1977	recent@bitcoin_Mining|top@bitcoin_Mining		How much does a BTC mining operation in Paraguay generate? 🤫🤫🤔🤔👇👇👇👇👇
+1625293	bitcoin	1	21	0	0	5.1	1532836	1977	recent@bitcoinplusplus|top@bitcoinplusplus		fear of quantum computing 🤔🤫👇👇👇
+1625092	AI	1	21	0	0	10.9	1532699	508	recent@AI|top@AI		Character.AI Is Bankrupt. Who Gets Your Private Conversations?
+1624598	AI	1	9	0	0	31.9	1575305	132	recent@AI		Introducing Amazon Ergo
+1625355	events	3	0	0	0	0.7	296825	5987	recent@bitcoin_beginners|top@bitcoin_beginners	FRESH	[Live] Africa Bitcoin Conference 5th Edition 2026 | Day 3
+1625350	bitcoin	1	0	0	0	1.4	296825	5987	recent@bitcoin_beginners|top@bitcoin_beginners	FRESH	Find coins sitting behind exposed public keys.
+1625344	bitcoin	1	0	0	0	1.7	238412	484	recent@bitcoin_beginners|top@bitcoin_beginners	FRESH	Alternative monetary architecture
+1625069	bitcoin	1	0	0	1	11.7	296825	5987	recent@bitcoin_beginners|top@bitcoin_beginners		21 sats to 21 Lightning addresses at 21 different domains, in one batch
+1625217	bitcoin	1	0	0	0	7.9	1532836	1977	recent@bitcoinplusplus|top@bitcoinplusplus		Pregonero serves to connect @MostroP2P with Telegram;🤔🤫🫶✍️✍️🫶👇👇
+1624617	bitcoin	1	0	0	0	30.4	1532836	1977	recent@bitcoinplusplus		🧌🔔 Order channels are alive again! ✌️🤟🤘🫶🫶✍️✍️👇👇
+1624789	bitcoinplusplus	1	0	0	0	19.6	1622931	141	recent@bitcoinplusplus|top@bitcoinplusplus		Which wallet apps sign the binary you actually run
+1625346	devs	1	0	0	0	1.7	879734	10550	recent@devs|top@devs	FRESH	Alpine 3.25.0 released
+1625109	devs	1	0	0	0	10.5	297791	8201	recent@devs|top@devs		21yo Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets
+1625006	devs	1	0	0	0	13.4	272410	2606	recent@devs|top@devs		wallabag: self-hosted app to save and read web pages & articles later
+1624541	devs	1	0	0	0	35.4	297791	8201	recent@devs		New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation
+1624752	bitcoin	1	0	0	0	21.3	297791	8201	recent@AI|top@AI		US issued a quantum security warning that could put bitcoin’s math to the test
