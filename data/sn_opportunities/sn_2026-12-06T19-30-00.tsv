@@ -1,0 +1,49 @@
+# id	sub	tier	score	bounty	ncom	ageH	op_since	op_nitems	hits	tags	title
+1626765	tech	1	1044	0	4	3.6	30782	26335	recent@tech|top@tech	HOT,SIGNAL	Opinions On Start9 RISC-V Router?
+1626802	AI	1	958	0	4	1.8	1	28051	recent@bitcoin_Mining|top@bitcoin_Mining|recent@AI	FRESH,SIGNAL	Panthalassa - Wave Powered Datacenters
+1626723	bitcoin	1	875	0	6	5.9	178	958	recent@bitcoin|top@bitcoin	SIGNAL	Sunday Survey: What's the most likely reason for the NSA announcement?
+1626734	tech	1	404	0	0	5.1	382968	452	recent@tech|top@tech	SIGNAL	Google Play Integrity locks out alternative operating systems
+1626649	AI	1	125	0	0	8.2	382968	452	recent@AI|top@AI	SIGNAL	Running Inkling-2-Mini with 500k context on a 16 GB GPU
+1626488	bitcoin	1	30474	0	75	18.4	213520	109	recent@bitcoin|top@bitcoin	HOT	I'm Brian Hirschfield, aka Fundamentals - Founder of Magic Internet Math - AMA!
+1626599	bitcoin	1	11542	0	2	15.7	1278026	965	recent@bitcoin|top@bitcoin|recent@devs	HOT	Just a sobering reminder
+1626489	bitcoin	1	2040	0	6	18.4	3823	148	recent@bitcoin|top@bitcoin	HOT	Prediction: Bitcoin will fork three or four times over post-quantum
+1626439	math	2	2031	0	16	20.3	74100	14185	recent@bitcoin|top@bitcoin	HOT,SELF_POST_OPP	Cryptography rumors are getting more specific
+1626406	bitcoin	1	1836	0	16	21.2	724606	14697	recent@bitcoin|top@bitcoin|recent@AI	HOT	Bitcoin is Overvalued Trash (FT, Madam Toothache)
+1626224	bitcoin	1	1595	0	2	28.3	724606	14697	recent@bitcoin	HOT	Parasites, Pensions... and What If We Just Buy Stonks?! (FT, Toby Nangle)
+1626370	meta	1	875	0	1	23.0	1	28051	recent@meta|top@meta		SN Saturday Newsletter 12/5/26
+1626394	bitcoin	1	712	0	29	22.0	631896	3216	recent@bitcoin|top@bitcoin		I love Bitcoin... But it's over. What a ride.
+1626306	bitcoin	1	701	0	0	25.6	5705	2696	recent@bitcoin		Yale + NYU Researchers Sent QC Secure BTC Transaction - Panic Cancelled?
+1626133	nostr	1	700	0	0	32.4	30993	3772	recent@nostr		They put a bike on Nostr - LNBits
+1626320	AskSN	2	483	0	3	25.0	1450322	198	recent@bitcoin		Bitcoin + Roth IRA
+1626176	bitcoin	1	465	0	1	30.0	297791	8212	recent@bitcoin		Arkham flags 3,400 Bitcoin moving after more than 16 years of dormancy
+1626592	tech	1	378	0	0	16.6	382968	452	recent@tech|top@tech		DKIM was introduced at a very unlucky time; or, happy 20 years of CVE-2008-0166
+1626536	bitcoin	1	354	0	0	18.0	3823	148	recent@bitcoin|top@bitcoin		Did Satoshi's coins move? A live tracker for all 21,953 Patoshi coins
+1626090	tech	1	353	0	1	35.9	382968	452	recent@tech		Post-Quantum GitHub SSH
+1626600	bitcoin	1	350	0	0	15.5	1552562	233	recent@bitcoin|top@bitcoin		Pasopkanpay: pay LaoQR with bitcoin in Laos over Lightning
+1626486	tech	1	327	0	2	18.5	1552562	233	recent@tech|top@tech|recent@AI		vie ⟢ (@viemccoy) on X: I've resigned from my position as a researcher at OpenAI
+1626310	bitcoinplusplus	1	311	0	0	25.4	328182	4156	recent@bitcoinplusplus		bitcoin++ Advent 2026: HD Wallets -- Jimmy Song
+1626134	AskSN	2	205	0	0	32.3	1532836	2010	recent@bitcoin		And have we reached December—the month of quantum FUD?🤫🤔👇👇👇👇
+1626365	bitcoin	1	204	0	0	23.3	462245	321	recent@bitcoinplusplus|top@bitcoinplusplus|recent@nostr		How to Build a Decentralized VPN Marketplace
+1626118	AI	1	168	0	0	32.7	1490380	27	recent@AI		Bitcoin skill for your personal clanker?
+1626107	devs	1	165	0	0	33.4	1622085	10	recent@devs		Kent Beck: Human Needs >> Genie Needs
+1626469	AI	1	126	0	0	19.0	1575305	137	recent@AI|top@AI		DeepMind's AI rewrote 28,000 math papers in Lean and found holes in human proofs
+1626340	bitcoin	1	123	0	1	24.4	296825	5995	recent@bitcoin_beginners		Is Bitcoin dead? Bitcoin has been declared Dead now 514 times.
+1626313	bitcoin	1	76	0	0	25.2	296825	5995	recent@bitcoin_beginners		Malawians vs Bitcoiners
+1626382	AI	1	75	0	0	22.5	1532699	511	recent@AI|top@AI		An AI That Can't Read Your Conversations? There's a Catch.
+1626754	bitcoin	1	57	0	0	4.1	296825	5995	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitcoin_Mining		Open-Source Bitcoin Mining Lab Launches In Nairobi
+1626117	AI	1	57	0	0	32.8	297791	8212	recent@AI		UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'
+1626321	AI	1	51	0	0	24.9	1575305	137	recent@AI		OpenAI's model disproves the smooth 4D Poincaré conjecture, with a Lean proof
+1626823	bitcoin	1	36	0	0	0.9	1604245	15	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitcoinplusplus	FRESH	The Quantum Hook. Why Bitcoin’s Drop Below $50,000 Was Structural Not Accidental
+1626630	bitcoin	1	36	0	0	10.4	296825	5995	recent@bitcoin_beginners|top@bitcoin_beginners		True Bitcoin adoption requires understanding people's realities first.
+1626144	bitcoin	1	36	0	0	31.7	272410	2646	recent@bitcoin_beginners		Why Bitcoin didn’t worry about quantum hacks
+1626679	bitdevs	1	36	0	0	7.4	272410	2646	recent@bitdevs|top@bitdevs		Cashu CDK 0.18.5 patches critical flaw in wallet restore
+1626254	AI	1	21	0	0	27.5	297791	8212	recent@devs|recent@AI		From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe
+1626227	AI	1	21	0	0	28.2	1321152	83	recent@AI		Micron prioritizes data centers and reduces NAND supply for the consumer market
+1626258	AI	1	21	0	0	27.3	382968	452	recent@AI		Make Me a Million-Bench: a benchmark where AIs build companies in the real world
+1626590	bitcoin	1	10	0	0	16.8	297791	8212	recent@AI|top@AI		Bitcoin rattled as mystery holders wake $1.8b of sleeping coins
+1626828	bitcoin	1	5	0	0	0.8	1599170	6	recent@bitdevs|top@bitdevs	FRESH	Am I Worried About Bitcoin’s Future?
+1626824	AI	1	4	0	0	0.8	1575305	137	recent@AI|top@AI	FRESH	AIs got $15k to run 15 real businesses for 3 days, and the winner did nothing
+1626730	bitcoin	1	0	0	0	5.5	1532836	2010	recent@bitcoin_Mining|top@bitcoin_Mining		blockparty #51 statistics
+1626430	bitcoin	1	0	0	0	20.5	1532836	2010	recent@bitcoinplusplus|top@bitcoinplusplus		Mostro simplifies the process: starting with a peer-to-peer (P2P) exchange🤫🫶👇
+1626197	bitcoin	1	0	0	0	29.3	272410	2646	recent@bitdevs		The biggest upgrade to Cashu's cryptography yet: BLS signatures and v3 keysets!
+1626782	AI	1	0	0	0	2.7	382968	452	recent@AI|top@AI		MiniMax open-sources MFlashKV, an accelerator-driven NVMe I/O layer for LLM
