@@ -1,42 +1,42 @@
 # topic	sources	score	seen_in_sn	rising_flag
-# generated 2026-12-06T12:55:09.428Z; n=40
-bitcoin	sn:bitcoin,sn:AskSN,sn:bitcoin_beginners	16.33	yes	
-cryptography	hn,sn:math	5.66	yes	
+# generated 2026-12-06T22:38:51.664Z; n=40
+bitcoin	sn:bitcoin	5.72	yes	
 brian hirschfield	sn:bitcoin	4.48	yes	
 fundamentals	sn:bitcoin	4.48	yes	
 founder	sn:bitcoin	4.48	yes	
 magic internet math	sn:bitcoin	4.48	yes	
-claude	hn	4.4	no	RISING
 just	sn:bitcoin	4.06	yes	
-the progress empire strikes back	sn:Politics_And_Law	3.64	no	RISING
-jeremy horpedahl	sn:Politics_And_Law	3.64	no	RISING
-human progress	sn:Politics_And_Law	3.64	no	RISING
-lodging	sn:BooksAndArticles	3.59	no	RISING
-wayfaring men book club	sn:BooksAndArticles	3.59	no	RISING
-chapter	sn:BooksAndArticles	3.59	no	RISING
-prediction	sn:bitcoin	3.3	yes	
-post-quantum	sn:bitcoin	3.3	yes	
-overvalued trash	sn:bitcoin	3.26	yes	
-madam toothache	sn:bitcoin	3.26	yes	
-parasites	sn:bitcoin	3.2	yes	
-pensions	sn:bitcoin	3.2	yes	
-what if we just buy stonks	sn:bitcoin	3.2	yes	
-toby nangle	sn:bitcoin	3.2	yes	
-post-buffett	sn:Stacker_Stocks	3.1	no	RISING
-are hedge funds	sn:Stacker_Stocks	3.1	no	RISING
-performance still bad	sn:Stacker_Stocks	3.1	no	RISING
-alphaville	sn:Stacker_Stocks	3.1	no	RISING
-joint	hn	3.06	no	RISING
-anthropic	hn	3.06	yes	
-you can tell chessplayers from their time use	sn:DIY	2.97	no	RISING
-andrew healey	sn:DIY	2.97	no	RISING
-saturday newsletter	sn:meta	2.94	yes	
-books	sn:BooksAndArticles	2.87	no	RISING
-articles weekly	sn:BooksAndArticles	2.87	no	RISING
-what	sn:bitcoin	2.85	yes	
-yale	sn:bitcoin	2.85	yes	
-researchers sent	sn:bitcoin	2.85	yes	
-secure	sn:bitcoin	2.85	yes	
-transaction	sn:bitcoin	2.85	yes	
-panic cancelled	sn:bitcoin	2.85	yes	
-pool	sn:AskSN	2.83	no	RISING
+capitalism book club	sn:BooksAndArticles	4.02	no	RISING
+chapter	sn:BooksAndArticles	4.02	no	RISING
+slavery	sn:BooksAndArticles	4.02	no	RISING
+highest stage	sn:BooksAndArticles	4.02	no	RISING
+capitalism	sn:BooksAndArticles	4.02	no	RISING
+worried about bitcoin	sn:bitcoin	3.7	yes	
+future	sn:bitcoin	3.7	yes	
+cryptography	sn:math	3.32	yes	
+prediction	sn:bitcoin	3.31	yes	
+post-quantum	sn:bitcoin	3.31	yes	
+sci-fi	sn:aliens_and_UFOs	3.08	no	RISING
+opinions on	sn:tech	3.06	yes	
+risc	sn:tech	3.06	yes	
+router	sn:tech	3.06	yes	
+panthalassa	sn:AI	3.04	yes	
+wave powered datacenters	sn:AI	3.04	yes	
+sunday survey	sn:bitcoin	2.94	yes	
+what	sn:bitcoin	2.94	yes	
+making	hn	2.84	no	RISING
+open-source	hn	2.84	yes	
+sunday discussion thread	sn:Stacker_Sports	2.83	no	RISING
+emirates cup survivor pool	sn:Stacker_Sports	2.73	no	RISING
+build	hn	2.72	yes	
+snakes	hn	2.68	no	RISING
+slow-motion	hn	2.68	no	RISING
+local	hn	2.66	no	RISING
+very	sn:Stacker_Sports	2.65	no	RISING
+utsa	sn:Stacker_Sports	2.65	no	RISING
+google play integrity	sn:tech	2.64	yes	
+daily discussion thread	sn:Music	2.63	no	RISING
+music saloon	sn:Music	2.63	no	RISING
+daniel jones	sn:Stacker_Sports	2.6	no	RISING
+dkim	sn:tech	2.58	yes	
+the world	sn:Travel	2.56	no	RISING
