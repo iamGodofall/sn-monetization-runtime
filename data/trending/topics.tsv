@@ -1,42 +1,42 @@
 # topic	sources	score	seen_in_sn	rising_flag
-# generated 2026-12-05T22:36:34.663Z; n=40
-bitcoin	sn:bitcoin,sn:AskSN	8.01	yes	
-week	sn:Stacker_Stocks,sn:AskSN	5.79	no	RISING
-anthropic	hn	5.09	yes	
+# generated 2026-12-06T12:55:09.428Z; n=40
+bitcoin	sn:bitcoin,sn:AskSN,sn:bitcoin_beginners	16.33	yes	
+cryptography	hn,sn:math	5.66	yes	
+brian hirschfield	sn:bitcoin	4.48	yes	
+fundamentals	sn:bitcoin	4.48	yes	
+founder	sn:bitcoin	4.48	yes	
+magic internet math	sn:bitcoin	4.48	yes	
+claude	hn	4.4	no	RISING
+just	sn:bitcoin	4.06	yes	
 the progress empire strikes back	sn:Politics_And_Law	3.64	no	RISING
 jeremy horpedahl	sn:Politics_And_Law	3.64	no	RISING
 human progress	sn:Politics_And_Law	3.64	no	RISING
-lodging	sn:BooksAndArticles	3.54	no	RISING
-wayfaring men book club	sn:BooksAndArticles	3.54	no	RISING
-chapter	sn:BooksAndArticles	3.54	no	RISING
-lesson	sn:bitcoin	3.53	yes	
-digital fool	sn:bitcoin	3.53	yes	
-gold	sn:bitcoin	3.53	yes	
-coinos	sn:bitcoin	3.24	yes	
+lodging	sn:BooksAndArticles	3.59	no	RISING
+wayfaring men book club	sn:BooksAndArticles	3.59	no	RISING
+chapter	sn:BooksAndArticles	3.59	no	RISING
+prediction	sn:bitcoin	3.3	yes	
+post-quantum	sn:bitcoin	3.3	yes	
+overvalued trash	sn:bitcoin	3.26	yes	
+madam toothache	sn:bitcoin	3.26	yes	
 parasites	sn:bitcoin	3.2	yes	
 pensions	sn:bitcoin	3.2	yes	
 what if we just buy stonks	sn:bitcoin	3.2	yes	
 toby nangle	sn:bitcoin	3.2	yes	
-bitcoin well	sn:bitcoin	3.15	yes	
-welcome	sn:Music	3	no	RISING
-hell stackers	sn:Music	3	no	RISING
-msty	sn:Stacker_Stocks	3	no	RISING
-payout	sn:Stacker_Stocks	3	no	RISING
-the secret stake takes	sn:Stacker_Stocks	3	no	RISING
-post-buffett	sn:Stacker_Stocks	2.95	no	RISING
-are hedge funds	sn:Stacker_Stocks	2.95	no	RISING
-performance still bad	sn:Stacker_Stocks	2.95	no	RISING
-alphaville	sn:Stacker_Stocks	2.95	no	RISING
-saturday newsletter	sn:meta	2.91	yes	
-google play integrity	hn	2.88	no	RISING
-rip van winkle	sn:bitcoin	2.88	yes	
+post-buffett	sn:Stacker_Stocks	3.1	no	RISING
+are hedge funds	sn:Stacker_Stocks	3.1	no	RISING
+performance still bad	sn:Stacker_Stocks	3.1	no	RISING
+alphaville	sn:Stacker_Stocks	3.1	no	RISING
+joint	hn	3.06	no	RISING
+anthropic	hn	3.06	yes	
+you can tell chessplayers from their time use	sn:DIY	2.97	no	RISING
+andrew healey	sn:DIY	2.97	no	RISING
+saturday newsletter	sn:meta	2.94	yes	
 books	sn:BooksAndArticles	2.87	no	RISING
 articles weekly	sn:BooksAndArticles	2.87	no	RISING
-good	sn:bitcoin	2.87	no	RISING
-is bitcoin	sn:bitcoin	2.87	no	RISING
-cryptography scare warranted	sn:bitcoin	2.87	no	RISING
-joint	hn	2.86	no	RISING
-they	sn:nostr	2.85	yes	
-nostr	sn:nostr	2.85	yes	
-yale	sn:bitcoin	2.84	yes	
-researchers sent	sn:bitcoin	2.84	yes	
+what	sn:bitcoin	2.85	yes	
+yale	sn:bitcoin	2.85	yes	
+researchers sent	sn:bitcoin	2.85	yes	
+secure	sn:bitcoin	2.85	yes	
+transaction	sn:bitcoin	2.85	yes	
+panic cancelled	sn:bitcoin	2.85	yes	
+pool	sn:AskSN	2.83	no	RISING
