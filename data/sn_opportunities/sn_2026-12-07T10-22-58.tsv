@@ -1,0 +1,37 @@
+# id	sub	tier	score	bounty	ncom	ageH	op_since	op_nitems	hits	tags	title
+1626974	AI	1	386	0	4	8.4	1450322	199	recent@AI|top@AI	SIGNAL	Jensen Huang & Open vs Closed Source: by Eric S. Raymond on X
+1626957	AI	1	287	0	1	9.8	1575305	138	recent@AI|top@AI	SIGNAL	Tencent's open model cracked a 65-year-old X-ray puzzle and showed all its work
+1626488	bitcoin	1	30504	0	76	33.3	213520	109	recent@bitcoin	HOT	I'm Brian Hirschfield, aka Fundamentals - Founder of Magic Internet Math - AMA!
+1626599	bitcoin	1	11542	0	2	30.6	1278026	966	recent@bitcoin|recent@devs	HOT	Just a sobering reminder
+1626828	bitcoin	1	5067	0	0	15.7	1599170	6	recent@bitcoin|top@bitcoin|recent@bitdevs	HOT	Am I Worried About Bitcoin’s Future?
+1626439	math	2	2081	0	16	35.2	74100	14190	recent@bitcoin	HOT,SELF_POST_OPP	Cryptography rumors are getting more specific
+1626489	bitcoin	1	2040	0	6	33.3	3823	148	recent@bitcoin	HOT	Prediction: Bitcoin will fork three or four times over post-quantum
+1626802	AI	1	1793	0	13	16.6	1	28054	recent@bitcoin_Mining|top@bitcoin_Mining|recent@AI	HOT	Panthalassa - Wave Powered Datacenters
+1626765	tech	1	1246	0	6	18.5	30782	26335	recent@tech|top@tech	HOT	Opinions On Start9 RISC-V Router?
+1626723	bitcoin	1	876	0	9	20.7	178	958	recent@bitcoin|top@bitcoin		Sunday Survey: What's the most likely reason for the NSA announcement?
+1626734	tech	1	434	0	1	20.0	382968	455	recent@tech|top@tech		Google Play Integrity locks out alternative operating systems
+1626592	tech	1	378	0	0	31.5	382968	455	recent@tech		DKIM was introduced at a very unlucky time; or, happy 20 years of CVE-2008-0166
+1626648	bitcoin	1	355	0	4	23.1	272410	2648	recent@bitcoin|top@bitcoin		Robert Kiyosaki has sold all his Bitcoin
+1626536	bitcoin	1	354	0	1	32.8	3823	148	recent@bitcoin		Did Satoshi's coins move? A live tracker for all 21,953 Patoshi coins
+1626600	bitcoin	1	350	0	0	30.4	1552562	236	recent@bitcoin		Pasopkanpay: pay LaoQR with bitcoin in Laos over Lightning
+1626486	tech	1	327	0	2	33.4	1552562	236	recent@tech|recent@AI		vie ⟢ (@viemccoy) on X: I've resigned from my position as a researcher at OpenAI
+1626883	bitcoin	1	315	0	8	13.7	280679	24188	recent@bitcoin|top@bitcoin		Calm the FUD down and use post-quantum cryptography, says former NSA cyber boss
+1626878	DIY	3	291	0	0	13.9	280679	24188	recent@tech|top@tech		Matrix LiDAR Sensor And 6 DoF IMU, On A Single PCB
+1626469	AI	1	126	0	0	33.9	1575305	138	recent@AI		DeepMind's AI rewrote 28,000 math papers in Lean and found holes in human proofs
+1626649	AI	1	125	0	0	23.1	382968	455	recent@AI|top@AI		Running Inkling-2-Mini with 500k context on a 16 GB GPU
+1626824	AI	1	115	0	0	15.7	1575305	138	recent@AI|top@AI		AIs got $15k to run 15 real businesses for 3 days, and the winner did nothing
+1626823	bitcoin	1	57	0	0	15.7	1604245	15	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitcoinplusplus		The Quantum Hook. Why Bitcoin’s Drop Below $50,000 Was Structural Not Accidental
+1626754	bitcoin	1	57	0	0	18.9	296825	5996	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitcoin_Mining		Open-Source Bitcoin Mining Lab Launches In Nairobi
+1626630	bitcoin	1	36	0	0	25.3	296825	5996	recent@bitcoin_beginners		True Bitcoin adoption requires understanding people's realities first.
+1626679	bitdevs	1	36	0	0	22.3	272410	2648	recent@bitdevs|top@bitdevs		Cashu CDK 0.18.5 patches critical flaw in wallet restore
+1627043	Design	2	21	0	0	2.6	383547	4236	recent@bitcoin_beginners|top@bitcoin_beginners		Comparisons: Bitcoin-Safe vs Other Bitcoin Wallets
+1627011	bitcoin	1	21	0	0	6.2	296825	5996	recent@bitcoin_beginners|top@bitcoin_beginners		You're Not Scaring Me Out of Bitcoin
+1627005	bitcoin	1	21	0	0	6.8	1532836	2025	recent@bitcoinplusplus|top@bitcoinplusplus		Bitcoin is quietly upgrading itself for the quantum era.🤔🤫✌️✌️🤘🤟🫶🫶✍️✍️🙏🙏
+1626927	AI	1	21	0	0	11.0	1248037	2124	recent@AI|top@AI		The Interlisp Programming Environment
+1626590	bitcoin	1	10	0	0	31.6	297791	8212	recent@AI		Bitcoin rattled as mystery holders wake $1.8b of sleeping coins
+1627083	bitcoin	1	0	0	1	0.1	1627083	2	recent@bitcoin_beginners|top@bitcoin_beginners	FRESH	Decoding BIP-39: an infographic on how seed phrases are generated and used
+1626730	bitcoin	1	0	0	0	20.4	1532836	2025	recent@bitcoin_Mining|top@bitcoin_Mining		blockparty #51 statistics
+1627076	bitcoin	1	0	0	0	0.8	1532836	2025	recent@bitcoinplusplus|top@bitcoinplusplus	FRESH	Bitcoin is EXTREMELY secure; there is no need to fear quantum computing.🤫🤫✍️✍️
+1626430	bitcoin	1	0	0	0	35.4	1532836	2025	recent@bitcoinplusplus		Mostro simplifies the process: starting with a peer-to-peer (P2P) exchange🤫🫶👇
+1627065	bitdevs	1	0	0	0	2.1	145132	549	recent@bitdevs|top@bitdevs		From Sparrow to Nido: No pierdas tu privacidad con servidores de terceros
+1626782	AI	1	0	0	0	17.6	382968	455	recent@AI|top@AI		MiniMax open-sources MFlashKV, an accelerator-driven NVMe I/O layer for LLM
