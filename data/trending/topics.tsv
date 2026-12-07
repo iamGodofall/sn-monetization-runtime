@@ -1,11 +1,8 @@
 # topic	sources	score	seen_in_sn	rising_flag
-# generated 2026-12-06T22:38:51.664Z; n=40
-bitcoin	sn:bitcoin	5.72	yes	
-brian hirschfield	sn:bitcoin	4.48	yes	
-fundamentals	sn:bitcoin	4.48	yes	
-founder	sn:bitcoin	4.48	yes	
-magic internet math	sn:bitcoin	4.48	yes	
-just	sn:bitcoin	4.06	yes	
+# generated 2026-12-07T14:44:49.249Z; n=40
+tesla	hn,sn:news	6.3	yes	
+open	hn,sn:AI	5	yes	
+what	hn,sn:AskSN	4.82	yes	
 capitalism book club	sn:BooksAndArticles	4.02	no	RISING
 chapter	sn:BooksAndArticles	4.02	no	RISING
 slavery	sn:BooksAndArticles	4.02	no	RISING
@@ -13,30 +10,33 @@ highest stage	sn:BooksAndArticles	4.02	no	RISING
 capitalism	sn:BooksAndArticles	4.02	no	RISING
 worried about bitcoin	sn:bitcoin	3.7	yes	
 future	sn:bitcoin	3.7	yes	
-cryptography	sn:math	3.32	yes	
-prediction	sn:bitcoin	3.31	yes	
-post-quantum	sn:bitcoin	3.31	yes	
-sci-fi	sn:aliens_and_UFOs	3.08	no	RISING
-opinions on	sn:tech	3.06	yes	
-risc	sn:tech	3.06	yes	
-router	sn:tech	3.06	yes	
-panthalassa	sn:AI	3.04	yes	
-wave powered datacenters	sn:AI	3.04	yes	
-sunday survey	sn:bitcoin	2.94	yes	
-what	sn:bitcoin	2.94	yes	
-making	hn	2.84	no	RISING
-open-source	hn	2.84	yes	
-sunday discussion thread	sn:Stacker_Sports	2.83	no	RISING
-emirates cup survivor pool	sn:Stacker_Sports	2.73	no	RISING
-build	hn	2.72	yes	
-snakes	hn	2.68	no	RISING
-slow-motion	hn	2.68	no	RISING
-local	hn	2.66	no	RISING
-very	sn:Stacker_Sports	2.65	no	RISING
-utsa	sn:Stacker_Sports	2.65	no	RISING
-google play integrity	sn:tech	2.64	yes	
-daily discussion thread	sn:Music	2.63	no	RISING
-music saloon	sn:Music	2.63	no	RISING
-daniel jones	sn:Stacker_Sports	2.6	no	RISING
-dkim	sn:tech	2.58	yes	
-the world	sn:Travel	2.56	no	RISING
+wasm	sn:gaming	3.44	no	RISING
+arcade	sn:gaming	3.44	no	RISING
+minecraft	sn:gaming	3.44	no	RISING
+flash games online	sn:gaming	3.44	no	RISING
+panthalassa	sn:AI	3.3	yes	
+wave powered datacenters	sn:AI	3.3	yes	
+nishant bansal	sn:bitcoin	3.17	yes	
+bitcoin optech newsletter	sn:bitcoin	3.17	yes	
+recap podcast	sn:bitcoin	3.17	yes	
+opinions on	sn:tech	3.1	yes	
+risc	sn:tech	3.1	yes	
+router	sn:tech	3.1	yes	
+sunday discussion thread	sn:Stacker_Sports	2.91	no	RISING
+college football playoff bracket set	sn:Stacker_Sports	2.82	no	RISING
+pats trip	sn:Stacker_Sports	2.81	no	RISING
+bills	sn:Stacker_Sports	2.81	no	RISING
+my three takeways	sn:Stacker_Sports	2.81	no	RISING
+daily discussion thread	sn:Music	2.81	no	RISING
+music saloon	sn:Music	2.81	no	RISING
+douglas bakkum	sn:bitcoin	2.81	yes	
+pelican ride	hn	2.79	no	RISING
+ascii	hn	2.79	no	RISING
+cracking	hn	2.77	no	RISING
+very	sn:Stacker_Sports	2.77	no	RISING
+utsa	sn:Stacker_Sports	2.77	no	RISING
+data undercut krugman	sn:Politics_And_Law	2.72	no	RISING
+migration theory	sn:Politics_And_Law	2.72	no	RISING
+jensen huang	sn:AI	2.67	yes	
+closed source	sn:AI	2.67	yes	
+eric	sn:AI	2.67	yes	
