@@ -64087,3 +64087,21 @@
 2026-12-07T21:44:44.983Z	1627214	AI	1	125	0	1	7.0	382968	458	recent@AI|top@AI	SIGNAL	An anti-AI font blocks VoiceOver, but Claude can still read it
 2026-12-07T21:44:44.983Z	1627368	openagents	1	114	0	0	1.9	534967	264	recent@openagents|top@openagents	FRESH,SIGNAL	Request For Comment: Securing OpenAgents
 2026-12-07T21:44:44.983Z	1627132	movies	3	109	0	1	10.1	9274	30444	recent@history|top@history	SIGNAL	Xikipedia History: Tom Conway
+2026-12-07T23:58:10.897Z	1627364	bitcoin	1	3393	0	0	4.2	934367	1150	recent@bitcoin|top@bitcoin|recent@lightning	HOT,SIGNAL	Licash web wallet
+2026-12-07T23:58:10.897Z	1627156	bitcoin	1	2712	0	0	11.2	1014665	261	recent@bitcoin|top@bitcoin|recent@lightning	HOT,SIGNAL	Nishant Bansal - Bitcoin Optech Newsletter #433 Recap Podcast
+2026-12-07T23:58:10.897Z	1627314	AskSN	2	2436	0	25	5.4	48657	17320	recent@bitcoin|top@bitcoin	HOT,SIGNAL	Now is actually a really good time to *earn* in Bitcoin
+2026-12-07T23:58:10.897Z	1627265	bitcoin	1	1302	0	0	7.2	462245	322	recent@bitcoin|top@bitcoin|recent@bitcoinplusplus	HOT,SIGNAL	Responses to Quantum Fear — Last Week in Bitcoin (Nov 30 - Dec 06)
+2026-12-07T23:58:10.897Z	1627208	bitcoin	1	1239	0	8	9.3	402772	22804	recent@bitcoin|top@bitcoin	HOT,SIGNAL	What's Your Favourite "Bitcoin Killer" Take?
+2026-12-07T23:58:10.897Z	1627164	bitcoin	1	1048	0	1	10.8	3823	149	recent@bitcoin|top@bitcoin	HOT,SIGNAL	BitBox's Douglas Bakkum on why no hardware wallet is unhackable
+2026-12-07T23:58:10.897Z	1627425	bitcoin	1	845	0	2	2.0	74100	14205	recent@bitcoin|top@bitcoin|recent@bitdevs	FRESH,SIGNAL	Peter Wuille's hyrid elliptic curve - post quantum cryptography proposal
+2026-12-07T23:58:10.897Z	1627224	bitcoin	1	712	0	13	8.6	74100	14205	recent@bitcoin|top@bitcoin|recent@bitdevs	SIGNAL	felt: a bitcoin wallet with a quantum vault - eriklocalhost
+2026-12-07T23:58:10.897Z	1627297	math	2	653	0	2	6.0	74100	14205	recent@bitcoin|top@bitcoin|recent@bitdevs	SIGNAL	BitTorrent guy proposes stateless hash-based sig scheme at 2500 bytes
+2026-12-07T23:58:10.898Z	1627229	bitcoin	1	519	0	1	8.5	1614395	22	recent@bitcoin|top@bitcoin	SIGNAL	Bit Run, a small running app that pays sats: week of 7 Dec
+2026-12-07T23:58:10.898Z	1627250	bitcoin	1	485	0	1	7.9	178	959	recent@bitcoin|top@bitcoin	SIGNAL	Bitcoin Tech Talk #530: Suicide, Suffering, GTA VI Sucks, Post-Republican +more!
+2026-12-07T23:58:10.898Z	1627188	bitcoin	1	481	0	2	10.0	74100	14205	recent@bitcoin|top@bitcoin|recent@bitcoin_Mining	SIGNAL	📣 AMA ANNOUNCEMENT: vnprc, building Hashpool AMA - TOMORROW!
+2026-12-07T23:58:10.898Z	1627189	devs	1	429	0	0	10.0	297791	8216	recent@devs|top@devs	SIGNAL	OpenSSH Dropped Ed25519 as Default Key and Upgraded to ECDSA P-384 Curve
+2026-12-07T23:58:10.898Z	1627141	AI	1	301	0	0	11.9	280679	24203	recent@AI|top@AI	SIGNAL	AI leaders say they want transparency — here’s one metric they could start with
+2026-12-07T23:58:10.898Z	1627263	AskSN	2	250	0	2	7.3	280679	24203	recent@tech|top@tech	SIGNAL	Looking for alternatives to AnyDesk, TeamViewer, etc. | RustDesk
+2026-12-07T23:58:10.898Z	1627327	AI	1	141	0	0	5.3	1575305	139	recent@AI|top@AI	SIGNAL	AI taught microrobots to steer through 10,000 fake blood vessels in 10 minutes
+2026-12-07T23:58:10.898Z	1627214	AI	1	125	0	1	9.2	382968	458	recent@AI|top@AI	SIGNAL	An anti-AI font blocks VoiceOver, but Claude can still read it
+2026-12-07T23:58:10.898Z	1627368	openagents	1	114	0	0	4.1	534967	264	recent@openagents|top@openagents	SIGNAL	Request For Comment: Securing OpenAgents
