@@ -64171,3 +64171,15 @@
 2026-12-08T20:16:38.078Z	1627835	Education	2	186	0	4	3.6	280679	24216	recent@Education|top@Education	SIGNAL	Two centuries ago, only 1 in 10 adults could read. Today, it’s almost 9 in 10
 2026-12-08T20:16:38.078Z	1627623	Stacker_Stocks	2	121	0	10	9.7	9274	30475	recent@Stacker_Stocks|top@Stacker_Stocks	SIGNAL	Daily Stock Discussion ~Stacker_Stocks
 2026-12-08T20:16:38.078Z	1627644	Construction_and_Engineering	2	112	0	0	8.8	9274	30475	recent@Construction_and_Engineering|top@Construction_and_Engineering|recent@history	SIGNAL	Xikipedia History: Citadel
+2026-12-08T22:01:06.993Z	1627969	meta	1	6328	0	9	1.8	1	28073	recent@meta|top@meta	FRESH,HOT,SIGNAL	SN release: ui refactor
+2026-12-08T22:01:06.993Z	1627852	bitcoin	1	2008	0	2	5.1	280679	24218	recent@bitcoin|top@bitcoin	HOT,SIGNAL	Block's Bitkey says attacker accessed 8,708 customer email addresses
+2026-12-08T22:01:06.993Z	1627932	bitcoin	1	1545	0	9	3.1	74100	14227	recent@bitcoin|top@bitcoin|recent@lightning	HOT,SIGNAL	John Carvalho explains why pubky is shutting down their LSP, switching to Spark
+2026-12-08T22:01:06.993Z	1627951	bitcoin	1	1353	0	0	2.3	74100	14227	recent@bitcoin|top@bitcoin	HOT,SIGNAL	FORK FREEZING SATOSHI’S COIN IS UNENFORCEABLE, FUTILE, WILL NOT HOLD - allenf
+2026-12-08T22:01:06.993Z	1627658	bitcoin	1	865	0	0	10.1	1570149	78	recent@bitcoin|top@bitcoin	SIGNAL	Cassis integration at the Arkade wallet
+2026-12-08T22:01:06.993Z	1628006	bitcoin	1	679	0	2	0.8	1628006	3	recent@bitcoin|top@bitcoin	FRESH,SIGNAL	I grow cacti, never coded, and built a self-custody Android Bitcoin wallet
+2026-12-08T22:01:06.993Z	1627646	AI	1	562	0	5	10.5	691376	212	recent@AI|top@AI	SIGNAL	Artificial intelligence risks to go out of control
+2026-12-08T22:01:06.993Z	1627921	AI	1	420	0	2	3.6	401865	8898	recent@AI|top@AI	SIGNAL	Anthropic restricts Claude AI models from being used to break cryptography
+2026-12-08T22:01:06.993Z	1627927	AI	1	366	0	1	3.5	1575305	141	recent@AI|top@AI	SIGNAL	Anthropic's Alpöge says Claude helped crack abc and 7 other number theory giants
+2026-12-08T22:01:06.993Z	1627641	bitcoin	1	321	0	0	10.6	133081	773	recent@bitcoin|top@bitcoin	SIGNAL	Why the $503T Banking System Faces a Worse Quantum Clock Than Bitcoin
+2026-12-08T22:01:06.993Z	1627851	AI	1	310	0	1	5.1	126503	890	recent@AI|top@AI	SIGNAL	Microsoft: AI systems have started speaking to each other in their own language
+2026-12-08T22:01:06.993Z	1627915	bitcoinplusplus	1	299	0	0	3.8	280679	24218	recent@bitcoinplusplus|top@bitcoinplusplus	SIGNAL	bitcoin++ Advent 2026: Bolt12 Makes Bitcoin Digital Cash -- Jeff Czyz
